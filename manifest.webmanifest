@@ -1,0 +1,13 @@
+{
+  "name": "READMYCAR",
+  "short_name": "READMYCAR",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071114",
+  "theme_color": "#071114",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
