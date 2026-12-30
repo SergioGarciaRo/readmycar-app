@@ -1,0 +1,2 @@
+/*! READMYCAR (c) 2026. All rights reserved. Proprietary software: copying, reverse engineering, derivative works and AI training are prohibited without written permission. Third-party parts keep their own licences: see THIRD-PARTY.md. */
+import{Ct as e}from"./index-ktzbACme.js";var t=new e(`(orientation: landscape) and (max-height: 500px)`),n=new e(`((orientation: landscape) and (max-height: 500px)) or ((min-width: 1000px) and (min-height: 501px))`),r=new e(`(min-width: 1000px) and (min-height: 501px)`);export{t as n,n as r,r as t};

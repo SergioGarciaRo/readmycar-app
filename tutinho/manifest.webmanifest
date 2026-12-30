@@ -1,0 +1,74 @@
+{
+  "id": "/tutinho/",
+  "name": "READMYCAR",
+  "short_name": "READMYCAR",
+  "lang": "es",
+  "dir": "ltr",
+  "description": "Lee lo que dice tu coche: motor, consumo, temperaturas y averías, con un adaptador OBD Bluetooth. Gratis, sin cuenta y solo lee.",
+  "categories": [
+    "utilities",
+    "auto",
+    "lifestyle"
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#071114",
+  "theme_color": "#071114",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "share/panel.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "El panel, con el simulador"
+    },
+    {
+      "src": "share/alert.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Un aviso, con el simulador"
+    },
+    {
+      "src": "share/health.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Las averías, con el simulador"
+    },
+    {
+      "src": "share/panel-wide.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "El panel en un ordenador, con el simulador"
+    }
+  ]
+}

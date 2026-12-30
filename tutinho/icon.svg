@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#0c1d22"/>
+  <!-- The dial, lit up to the change of gear, and in its centre the step of the panel. -->
+  <path d="M30.8 102.2A47 47 0 0 1 95.5 34.1" fill="none" stroke="#f6f1e4" stroke-width="13"/>
+  <path d="M99.6 38.3A47 47 0 0 1 97.2 102.2" fill="none" stroke="#3b6d78" stroke-width="13"/>
+  <path d="M35 87H56.5L67 47H93" fill="none" stroke="#c2adff" stroke-width="13" stroke-linejoin="round"/>
+</svg>
